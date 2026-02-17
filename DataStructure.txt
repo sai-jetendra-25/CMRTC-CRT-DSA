@@ -1,0 +1,41 @@
+Data Structure :
+    ->to collect an organize Data
+    ->easy for access or retrival
+Linear Data Structure :
+    ->adjacent bases organize
+    ->LinkedList, Stack, QUeue, Array , String
+Non-Linear Data Structure :
+    ->trees, Graphs
+
+
+
+LinkedList :
+->an Sequential collection of Nodes is called Linked List
+Nodes :
+->A collection of data and address
+
+
+Types :
+Single Linked List
+    ->An LinkedList which can navigate in foward direction
+Doubly LinkedList
+
+Circular LinkedList
+
+Doubly Circular List
+
+
+
+Single Linked List:
+    ->Data =int/float/String/double/....
+    ->next = Store address of next Nodes
+
+
+     class Node{
+        int data;
+        Node next;
+        Node(int data){
+            this.data=data;
+            this.next=NULL;
+        }
+     }
