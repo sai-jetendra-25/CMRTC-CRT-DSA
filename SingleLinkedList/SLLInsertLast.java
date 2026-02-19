@@ -15,8 +15,15 @@ public class SLLInsertLast {
     public static void main(String[] args) {
         SLLInsertLast List1=new SLLInsertLast();
         List1.insertAtLast();
+        List1.insertAtLast();
+        List1.insertAtLast();
+        List1.insertAtLast();
+        List1.insertAtLast();
+        List1.display();
         List1.DeleteAtFIrst();
+        List1.display();
         List1.DeleteAtLast();
+        List1.display();
 
 
     }
@@ -48,10 +55,10 @@ public class SLLInsertLast {
     }
 }
 private void DeleteAtFIrst(){
-        System.out.println("Enter new node data to delete");
-        Node newNode=new Node(in.nextInt());
+        
+       
         if(head==null){
-            System.out.println("The list is null20");
+            System.out.println("The list is null");
         }
         else {
            
@@ -59,17 +66,30 @@ private void DeleteAtFIrst(){
 }
 }
 private void DeleteAtLast(){
-        System.out.println("Enter new node data to delete at last");
-        Node newNode=new Node(in.nextInt());
+     
+      
         if(head==null){
-            head=newNode;
+           System.out.println("The list if null");
         }
          else {
             Node curr=head;
-            while(curr.next!=null){
+            while(curr.next.next!=null){
                 curr=curr.next;
             }
             curr.next=null;
         }
+}
+private void display(){
+    if(head==null){
+        System.out.println("The list in null");
+    }
+    else {
+        Node curr=head;
+        while(curr!=null){
+      System.out.print(curr.data+"->");
+      curr=curr.next;
+        }
+      
+    }
 }
 }
