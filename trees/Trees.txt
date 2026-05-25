@@ -1,0 +1,51 @@
+Binary Tree:
+        -Node can have max of two children
+no of childrem:
+   ->full Binary Tree
+   ->Degenerated Binary Tree
+   ->Skewed Binary Tree
+
+
+->Full Binary Tree 
+    -0 or 2 children
+
+->Degenerated Tree:
+  -All internal node will have one child Node
+  -Its is alos called as Pathological Tree
+
+->Skewed Binary Tree
+  - left Skewed (all the node/children are in left side)
+  - Right Skewed(all the node/children are in right side)
+
+
+
+  Types Based on Level
+   ->Complete Binary Tree
+   ->Perfect Binary Tree
+   ->Balanced Binary Tree
+
+
+->Complete Binary Tree:
+   -All Levels expect Last level must be filled with child
+   -All  leaf nodes must aligned to left
+
+->Perfect Binary Tree:
+   -Every Node will have exact 2 children
+
+->Balanced Binary Tree:
+  - Depth=Height of left child - Height of Right child
+  -Values:
+  -Binary search Tree
+         left Node<root
+         rightNode>root
+
+
+->AVL Tree(Adelson-velsky and Landis Tree):
+   -Its also a binary Tree
+   -Balance = -1,0,1
+
+Traverls:
+->Pre Order - root-left - right
+In Order - left - root - right
+Post Order - left - right - root
+

@@ -1,0 +1,6 @@
+Stack  - 
+         ->LIFO - Last in first Out
+         ->push() - insertion
+         ->pop() - Delection
+         ->peek() - Last insertion
+         ->search() - to find
